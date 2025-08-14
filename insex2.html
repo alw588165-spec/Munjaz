@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Munjaz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --main-bg: #0a2940;
+      --gold: #c99a5b;
+      --light-bg: rgba(255, 255, 255, 0.05);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Cairo', sans-serif; background-color: var(--main-bg); color: white; line-height: 1.8; }
+    header {
+      background-color: var(--light-bg);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 2rem; position: sticky; top: 0; backdrop-filter: blur(8px); z-index: 1000;
+    }
+    header img { height: 50px; cursor: pointer; }
+    nav a { color: white; text-decoration: none; margin: 0 0.8rem; font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: var(--gold); }
+    .cta {
+      background-color: var(--gold); color: var(--main-bg);
+      padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    .cta:hover { background-color: #b48545; }
+    section { padding: 3rem 2rem; max-width: 1200px; margin: auto; }
+    h2 { color: var(--gold); text-align: right; margin-bottom: 1rem; font-size: 1.8rem; border-right: 4px solid var(--gold); padding-right: 0.5rem; }
+    .hero { text-align: center; padding: 4rem 2rem; background: linear-gradient(rgba(10, 41, 64, 0.8), rgba(10, 41, 64, 0.8)), url('munjaz.png') no-repeat center/contain; color: white; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { max-width: 600px; margin: auto; font-size: 1.1rem; }
+    .hero .btn {
+      display: inline-block; margin-top: 1.5rem; padding: 0.7rem 1.5rem;
+      background-color: var(--gold); color: var(--main-bg); font-weight: bold; border-radius: 6px; text-decoration: none; transition: background-color 0.3s;
+    }
+    .hero .btn:hover { background-color: #b48545; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+    .service { background-color: var(--light-bg); padding: 1.5rem; border-radius: 8px; }
+    footer { background-color: var(--light-bg); text-align: center; padding: 1rem; font-size: 0.9rem; margin-top: 2rem; }
+    footer a { color: var(--gold); text-decoration: none; margin: 0 0.5rem; }
+    .story, .contact { background-color: rgba(255,255,255,0.03); padding: 2rem; border-radius: 8px; margin-bottom: 2rem; }
+    .contact form { display: flex; flex-direction: column; gap: 1rem; }
+    .contact input, .contact textarea {
+      padding: 0.7rem; border-radius: 6px; border: none;
+      background-color: rgba(255,255,255,0.1); color: white;
+    }
+    .contact input::placeholder, .contact textarea::placeholder { color: rgba(255,255,255,0.7); }
+    .contact button {
+      width: fit-content; padding: 0.7rem 1.5rem; border: none;
+      border-radius: 6px; background-color: var(--gold); color: var(--main-bg); font-weight: bold; cursor: pointer; transition: background-color 0.3s;
+    }
+    .contact button:hover { background-color: #b48545; }
+
+    /* نافذة عرض اللوغو */
+    #logo-popup {
+      display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+      background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:2000;
+    }
+    #logo-popup img { max-width:90%; max-height:90%; border-radius:10px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" id="logo-link">
+      <img src="munjaz.png" alt="Munjaz Logo">
+    </a>
+    <nav>
+      <a href="#hero">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#story">قصتنا</a>
+      <a href="#contact-info">تواصل معنا</a>
+    </nav>
+    <a href="#contact" class="cta">تسجيل دخول</a>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>منجز - شريكك المهني للنجاح في سوق العمل</h1>
+    <p>منصة تقدم خدمات احترافية لدعمك في بناء ملفك المهني والتطور الوظيفي.</p>
+    <a href="#contact" class="btn">تسجيل دخول</a>
+  </section>
+
+  <section id="services">
+    <h2>خدماتنا</h2>
+    <div class="services">
+      <div class="service" data-aos="fade-up"><h3>الملفات الشخصية الاحترافية</h3><ul><li>كتابة وتصميم السير الذاتية.</li><li>صياغة خطابات التقديم (Cover Letters).</li><li>كتابة رسائل البريد المهني.</li><li>صياغة ملفات شخصية شاملة (CV + Cover Letter + Bio).</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="100"><h3>تحسين الحسابات المهنية</h3><ul><li>إنشاء أو تطوير حساب LinkedIn احترافي.</li><li>اختيار صورة شخصية رسمية ومناسبة.</li><li>تحسين الملف الشخصي ليظهر في نتائج البحث.</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="200"><h3>خدمات الترجمة المهنية</h3><ul><li>ترجمة السير الذاتية والخطابات.</li><li>ترجمة المستندات المهنية والأكاديمية.</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="300"><h3>التدريب والتوجيه الوظيفي</h3><ul><li>تدريبات على المقابلات الوظيفية.</li><li>استراتيجيات التسويق الذاتي.</li><li>خطط دخول سوق العمل.</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="400"><h3>الاستشارات المهنية والشخصية</h3><ul><li>استشارات مهنية للأفراد.</li><li>استشارات للمؤسسات التعليمية.</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="500"><h3>خطط التسويق للمراكز التعليمية والأكاديمية والتدريبية</h3><ul><li>دراسة السوق والمنافسين.</li><li>إنشاء خطة تسويق رقمية.</li><li>تصميم الحملات الإعلانية.</li><li>استراتيجيات تحسين الظهور الرقمي وزيادة عدد الطلاب/المتدربين.</li></ul></div>
+      <div class="service" data-aos="fade-up" data-aos-delay="600"><h3>التشبيك والربط المهني</h3><ul><li>ربط الباحثين عن عمل مع أصحاب العمل والشركات.</li><li>تنظيم فعاليات وورش عمل للتشبيك المهني.</li><li>متابعة فرص التعاون والشراكات المهنية.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <h2>قصتنا</h2>
+    <p>منصة منجز تسعى لدعم المهنيين والطلاب لتطوير ملفاتهم المهنية والتواصل مع سوق العمل بطريقة احترافية، برؤية واضحة ورسالة محفزة للتقدم.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>أنشئ حسابك الآن</h2>
+    <form>
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea rows="5" placeholder="رسالتك" required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <section class="contact" id="contact-info">
+    <h2>تواصل معنا الآن</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li>📱 رقم الجوال: 09999999</li>
+      <li>☎ الرقم الأرضي: 2222222</li>
+      <li>📘 فيسبوك: <a href="https://facebook.com/منجز" target="_blank" style="color: var(--gold); text-decoration: none;">منجز</a></li>
+      <li>📸 إنستغرام: <a href="https://instagram.com/munjaz" target="_blank" style="color: var(--gold); text-decoration: none;">munjaz</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 منصة منجز | <a href="#">سياسة الخصوصية</a> | <a href="#">شروط الاستخدام</a></p>
+  </footer>
+
+  <!-- نافذة اللوغو المكبرة -->
+  <div id="logo-popup">
+    <img src="munjaz.png" alt="Munjaz Full Logo">
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    // عرض اللوغو المكبر
+    const logoLink = document.getElementById('logo-link');
+    const popup = document.getElementById('logo-popup');
+
+    logoLink.addEventListener('click', function(e) {
+      e.preventDefault();
+      popup.style.display = 'flex';
+    });
+
+    popup.addEventListener('click', function() {
+      popup.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
